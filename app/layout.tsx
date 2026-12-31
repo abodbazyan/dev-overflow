@@ -3,8 +3,6 @@ import localFont from 'next/font/local'
 import { ThemeProvider } from 'next-themes'
 import './globals.css'
 
-import Navbar from '@/components/navigation/navbar'
-
 const inter = localFont({
   src: '../fonts/InterVF.ttf',
   variable: '--font-inter',
@@ -40,7 +38,6 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
           defaultTheme="system"
           disableTransitionOnChange
         >
-          <Navbar />
           {children}
         </ThemeProvider>
       </body>
